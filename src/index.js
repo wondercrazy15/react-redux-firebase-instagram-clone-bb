@@ -13,6 +13,10 @@ import store from './store';
 
 import App from './App';
 import Loader from './components/UI/Loader/Loader';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 const Wrapper = styled.div`
   width: 100%;
